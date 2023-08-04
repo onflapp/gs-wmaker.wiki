@@ -17,3 +17,22 @@ You can get all information about all supported properties, methods and signals 
 ```
 gdbus introspect --session --dest org.wmaker.WMServer --object-path /org/wmaker/WMDesktop
 ```
+
+# API
+
+## methods
+
+- GetWindows
+- ActivateWindow
+- ActivateWorkspace
+
+## properties
+
+- Version
+- ActiveWindow
+- ActiveWorkspace
+
+## signals
+
+- OnWindowActivate
+- OnWorkspaceActivate
